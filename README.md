@@ -3,7 +3,7 @@
 [!["Releases"](https://img.shields.io/github/v/release/smallbomb/invention.svg?color=success&style=plastic)](https://github.com/smallbomb/invention/releases)
 !["Releases-Date"](https://img.shields.io/github/release-date/smallbomb/invention.svg?style=plastic)
 
-# invention
+# supremo
 Thank you for everything, Kirara Fantasia!
 
 # invention on emulator
