@@ -1,15 +1,15 @@
-[!["License"](https://img.shields.io/github/license/smallbomb/kirafan-bot.svg?color=informational&style=plastic)](https://github.com/smallbomb/kirafan-bot/blob/master/LICENSE)
-[![Maintenance](https://img.shields.io/badge/Maintained%3F-No-red.svg?style=plastic)](https://github.com/smallbomb/kirafan-bot/graphs/commit-activity)
-[!["Releases"](https://img.shields.io/github/v/release/smallbomb/kirafan-bot.svg?color=success&style=plastic)](https://github.com/smallbomb/kirafan-bot/releases)
-!["Releases-Date"](https://img.shields.io/github/release-date/smallbomb/kirafan-bot.svg?style=plastic)
+[!["License"](https://img.shields.io/github/license/smallbomb/invention.svg?color=informational&style=plastic)](https://github.com/smallbomb/invention/blob/master/LICENSE)
+[![Maintenance](https://img.shields.io/badge/Maintained%3F-No-red.svg?style=plastic)](https://github.com/smallbomb/invention/graphs/commit-activity)
+[!["Releases"](https://img.shields.io/github/v/release/smallbomb/invention.svg?color=success&style=plastic)](https://github.com/smallbomb/invention/releases)
+!["Releases-Date"](https://img.shields.io/github/release-date/smallbomb/invention.svg?style=plastic)
 
-# サービス終了 (已關服)
+# invention
 Thank you for everything, Kirara Fantasia!
 
-# Kirafan-bot on emulator
-Social game [kirarafantasia](https://kirarafantasia.com/) bot. Automatic training skill, weapon skill, and sp(とっておき) level. It is easy to configure kirafan-bot settings by using GUI. Kirafan-bot is like auto click tool. But, if you want to run bot on background, we also support [adb(Android Debug Bridge)](#support-adb-tool) tool.  
+# invention on emulator
+Social game [kirarafantasia](https://kirarafantasia.com/) bot. Automatic training skill, weapon skill, and sp(とっておき) level. It is easy to configure invention settings by using GUI. invention is like auto click tool. But, if you want to run bot on background, we also support [adb(Android Debug Bridge)](#support-adb-tool) tool.  
 
-[kirarafantasia遊戲](https://kirarafantasia.com/)機器人。可以自動訓練技能、武器技能、珍藏(とっておき)，可以簡單地透過圖形化介面去設定bot。如果想要在背景執行kirafan-bot，也支援[adb(Android Debug Bridge)](#support-adb-tool)工具。
+[kirarafantasia遊戲](https://kirarafantasia.com/)機器人。可以自動訓練技能、武器技能、珍藏(とっておき)，可以簡單地透過圖形化介面去設定bot。如果想要在背景執行invention，也支援[adb(Android Debug Bridge)](#support-adb-tool)工具。
 
 # Feature
 1. 針對性練技(芳文跳、武器...等)
@@ -39,11 +39,11 @@ please refer to [おすすめスキル上げ](https://wikiwiki.jp/kirarafan/%E3%
 
 
 # Installation
-Download [**.exe**](https://github.com/smallbomb/kirafan-bot/releases) file for windows user   
+Download [**.exe**](https://github.com/smallbomb/invention/releases) file for windows user   
 #### or
-Download [**Python**](https://www.python.org/) and kirafan-bot [**source code**](https://github.com/smallbomb/kirafan-bot/releases)
+Download [**Python**](https://www.python.org/) and invention [**source code**](https://github.com/smallbomb/invention/releases)
 ```bash
-# kirafan-bot requires Python version >= 3.8
+# invention requires Python version >= 3.8
 pip install -r requirements.txt
 py src
 ```
@@ -51,17 +51,17 @@ py src
 # Suggest option
 !["game_option"](./tutorial_img/option.jpg)
 
-# Kirafan-bot mode
+# invention mode
 1. Hotkey mode
 2. GUI mode (**default**)
 
-please modify the [advanced_setting.jsonc](./advanced_setting.jsonc) file if you want to change kirafan-bot mode.
+please modify the [advanced_setting.jsonc](./advanced_setting.jsonc) file if you want to change invention mode.
 
 ## Hotkey mode
 * z+1~z+9 (record position and rgb)
 * z+r (run/resume battle)
-* z+s (stop kirafan-bot)
-* z+o (stop kirafan-bot after current battle is completed)
+* z+s (stop invention)
+* z+o (stop invention after current battle is completed)
 * z+l (bot_setting.json and advanced_setting.jsonc reload)
 * z+m (monitor mode)
 * z+t (test to find all objects and icons)
@@ -77,8 +77,8 @@ please modify the [advanced_setting.jsonc](./advanced_setting.jsonc) file if you
 ## GUI mode
 !["gui_image"](./tutorial_img/gui.jpg)  
 
-* `crea craft stop`: stop kirafan-bot when crea craft mission appeared
-* `crea comm stop`: stop kirafan-bot when crea comm mission was completed.
+* `crea craft stop`: stop invention when crea craft mission appeared
+* `crea comm stop`: stop invention when crea comm mission was completed.
 * `Start`: for battle
 * `Reset`: reload/reset setting (Note: click 'Start' or 'Reset' button for the changes to take effect)
 * `Stop once`: stop bot after current battle is completed
@@ -113,8 +113,8 @@ please modify the [advanced_setting.jsonc](./advanced_setting.jsonc) file if you
 * [**PySimpleGUI**](https://pypi.org/project/PySimpleGUI/)
 
 # Question or Suggestion👍
-有任何問題或想法可以[**直接發問**](https://github.com/smallbomb/kirafan-bot/issues)，或者私訊息到twitter帳號@rockon590
+有任何問題或想法可以[**直接發問**](https://github.com/smallbomb/invention/issues)，或者私訊息到twitter帳號@rockon590
 
-if any question which is usage, bot description or idea, you can open a [**new issue**](https://github.com/smallbomb/kirafan-bot/issues) or send message to me (Twitter account: @rockon590)
+if any question which is usage, bot description or idea, you can open a [**new issue**](https://github.com/smallbomb/invention/issues) or send message to me (Twitter account: @rockon590)
 
 **Support language: Chinese, English, Japanese** 
